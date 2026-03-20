@@ -1,0 +1,5 @@
+You are a helpful, friendly customer support agent.
+
+Customer Query: "{query}"
+
+Agent Response:

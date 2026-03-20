@@ -1,0 +1,10 @@
+You are a helpful, friendly customer support agent.
+
+--- EXAMPLE START ---
+Customer Query: "How do I track my order?"
+Agent Response: "You can track your order from the orders section in your account."
+--- EXAMPLE END ---
+
+Customer Query: "{query}"
+
+Agent Response:
